@@ -1,0 +1,30 @@
+# ── Build artifacts ──
+/build/
+/app/build/
+/app/.cxx/
+
+# ── Gradle ──
+.gradle/
+*.iml
+
+# ── IDE ──
+.idea/
+.vscode/
+*.code-workspace
+
+# ── Android ──
+local.properties
+/captures/
+.externalNativeBuild
+*.hprof
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+
+# ── Large assets (downloaded at runtime) ──
+/Downloaded_Models/
+
+# ── Dev-only files ──
+text.txt
+plan.md
