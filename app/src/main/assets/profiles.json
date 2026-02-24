@@ -1,0 +1,64 @@
+{
+  "profiles": {
+    "flagship": {
+      "min_cores": 8,
+      "min_ram_mb": 6000,
+      "model": "ggml-base.en-q8_0.bin",
+      "model_size_mb": 78,
+      "backend_preference": [
+        "vulkan",
+        "cpu"
+      ],
+      "threads": 6,
+      "beam_size": 3,
+      "sample_rate": 16000,
+      "chunk_seconds": 5
+    },
+    "high": {
+      "min_cores": 6,
+      "min_ram_mb": 4000,
+      "model": "ggml-base.en-q5_1.bin",
+      "model_size_mb": 57,
+      "backend_preference": [
+        "cpu"
+      ],
+      "threads": 4,
+      "beam_size": 2,
+      "sample_rate": 16000,
+      "chunk_seconds": 5
+    },
+    "balanced": {
+      "min_cores": 4,
+      "min_ram_mb": 3000,
+      "model": "ggml-tiny.en-q5_1.bin",
+      "model_size_mb": 31,
+      "backend_preference": [
+        "cpu"
+      ],
+      "threads": 2,
+      "beam_size": 1,
+      "sample_rate": 16000,
+      "chunk_seconds": 5
+    },
+    "lite": {
+      "min_cores": 2,
+      "min_ram_mb": 1500,
+      "model": "ggml-tiny.en-q5_1.bin",
+      "model_size_mb": 31,
+      "backend_preference": [
+        "cpu"
+      ],
+      "threads": 1,
+      "beam_size": 1,
+      "sample_rate": 16000,
+      "chunk_seconds": 3
+    }
+  },
+  "model_urls": {
+    "ggml-tiny.en-q5_1.bin": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-tiny.en-q5_1.bin",
+    "ggml-base.en-q5_1.bin": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-base.en-q5_1.bin",
+    "ggml-base.en-q8_0.bin": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-base.en-q8_0.bin",
+    "ggml-small-q5_1.bin": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-small-q5_1.bin",
+    "ggml-medium.en-q5_0.bin": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-medium.en-q5_0.bin"
+  }
+}
