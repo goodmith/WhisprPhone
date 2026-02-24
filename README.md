@@ -16,9 +16,10 @@
 - [Key Features](#key-features)
 - [Architecture](#architecture)
 - [Device Profiles and Models](#device-profiles-and-models)
-- [Getting Started](#getting-started)
-  - [Prerequisites](#prerequisites)
-  - [Installation](#installation)
+- [Install (Users)](#install)
+  - [Download APK](#download-the-apk)
+  - [Enable the Keyboard](#enable-the-keyboard)
+- [Build from Source (Developers)](#build-from-source)
 - [Usage](#usage)
 - [Performance and Testing](#performance-and-testing)
 - [Permissions](#permissions)
@@ -140,22 +141,44 @@ The Kotlin and JNI layers are **fully wired for Vulkan GPU acceleration**:
 
 ---
 
-## Getting Started
+## Install
 
-### Prerequisites
+**You do not need Android Studio to use WhisprPhone.** Just grab the APK and install it.
 
-- **Android Studio** Hedgehog (2023.1) or later
-- **Android SDK** 34 (compileSdk)
-- **NDK** with CMake 3.22.1+
-- **Git** with submodule support
-- **Min Android Version**: API 24 (Android 7.0 Nougat)
+### Download the APK
 
-### Installation
+1. Go to the [**Releases**](https://github.com/goodmith/WhisprPhone/releases) page
+2. Download the latest `WhisprPhone-v*.apk` file
+3. Transfer it to your Android phone (or download directly on the phone)
+4. Open the APK and install it (you may need to enable "Install from unknown sources" in your phone's settings)
+5. A Whisper model will be downloaded on first launch (~31-78 MB depending on your device profile)
 
-**1. Clone the repository with submodules:**
+### Enable the Keyboard
+
+1. Go to **Settings > System > Languages & Input > On-screen keyboard**
+2. Enable **WhisprPhone**
+3. Switch to WhisprPhone when typing in any app
+
+---
+
+## Build from Source
+
+If you want to modify or contribute to WhisprPhone, you can build it yourself.
+
+**Prerequisites:**
+
+- Android Studio Hedgehog (2023.1) or later
+- Android SDK 34 (compileSdk)
+- NDK with CMake 3.22.1+
+- Git with submodule support
+- Min Android Version: API 24 (Android 7.0 Nougat)
+
+**Steps:**
+
+1. Clone the repository with submodules:
 
 ```bash
-git clone --recurse-submodules https://github.com/<your-username>/WhisprPhone.git
+git clone --recurse-submodules https://github.com/goodmith/WhisprPhone.git
 cd WhisprPhone
 ```
 
@@ -165,24 +188,9 @@ The `--recurse-submodules` flag is **required** — it pulls the `whisper.cpp` i
 git submodule update --init --recursive
 ```
 
-**2. Open in Android Studio:**
-
-- Open the `WhisprPhone` directory as a project
-- Let Gradle sync (it will download dependencies automatically)
-- The NDK/CMake build of whisper.cpp happens at compile time
-
-**3. Build and Run:**
-
-- Select your device or emulator (must be `arm64-v8a` or `armeabi-v7a`)
-- Click **Run**
-- The app will launch the onboarding/setup flow on first run
-- A Whisper model will be downloaded on first launch (~31-78 MB depending on your device profile)
-
-**4. Enable the Keyboard:**
-
-- Go to **Settings > System > Languages & Input > On-screen keyboard**
-- Enable **WhisprPhone**
-- Switch to WhisprPhone when typing in any app
+1. Open the `WhisprPhone` directory in Android Studio and let Gradle sync.
+2. Select your device (must be `arm64-v8a` or `armeabi-v7a`) and click **Run**.
+3. The NDK/CMake build of whisper.cpp happens automatically at compile time.
 
 ---
 
