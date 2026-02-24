@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Profile settings -->
+    <PreferenceCategory android:title="@string/pref_category_profile">
+
+        <SwitchPreferenceCompat
+            android:key="auto_mode"
+            android:title="@string/pref_auto_mode"
+            android:summary="@string/pref_auto_mode_summary"
+            android:defaultValue="true" />
+
+        <ListPreference
+            android:key="performance_preset"
+            android:title="@string/pref_performance_preset"
+            android:entries="@array/profile_entries"
+            android:entryValues="@array/profile_values"
+            android:defaultValue="lite" />
+
+        <Preference
+            android:key="device_info"
+            android:title="@string/pref_device_info"
+            android:selectable="false" />
+
+    </PreferenceCategory>
+
+    <!-- Model management — individual per-model rows -->
+    <PreferenceCategory android:title="@string/pref_category_models">
+
+        <ListPreference
+            android:key="active_model"
+            android:title="@string/pref_active_model"
+            android:summary="@string/pref_active_model_summary"
+            android:defaultValue="" />
+
+        <Preference
+            android:key="model_ggml_base_en_q8_0"
+            android:title="Base EN Q8 (78 MB)"
+            android:summary="Not downloaded" />
+
+        <Preference
+            android:key="model_ggml_base_en_q5_1"
+            android:title="Base EN Q5 (57 MB)"
+            android:summary="Not downloaded" />
+
+        <Preference
+            android:key="model_ggml_tiny_en_q5_1"
+            android:title="Tiny EN Q5 (31 MB)"
+            android:summary="Not downloaded" />
+
+        <Preference
+            android:key="storage_info"
+            android:title="@string/pref_storage_info"
+            android:selectable="false" />
+
+    </PreferenceCategory>
+
+    <!-- Advanced -->
+    <PreferenceCategory android:title="@string/pref_category_advanced">
+
+        <SwitchPreferenceCompat
+            android:key="performance_mode"
+            android:title="@string/pref_performance_mode"
+            android:summary="@string/pref_performance_mode_summary"
+            android:defaultValue="false" />
+
+        <SeekBarPreference
+            android:key="max_threads"
+            android:title="@string/pref_max_threads"
+            android:defaultValue="2"
+            android:max="6"
+            app:min="1"
+            app:showSeekBarValue="true" />
+
+        <SwitchPreferenceCompat
+            android:key="interim_results"
+            android:title="@string/pref_interim_results"
+            android:summary="@string/pref_interim_results_summary"
+            android:defaultValue="false" />
+
+        <SwitchPreferenceCompat
+            android:key="privacy_local_only"
+            android:title="@string/pref_privacy_local"
+            android:summary="@string/pref_privacy_local_summary"
+            android:defaultValue="true" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

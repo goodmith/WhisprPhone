@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WhisprPhone</string>
+    <string name="settings_title">WhisprPhone Settings</string>
+    <string name="mic_button_desc">Tap to start voice input</string>
+    <string name="subtype_en_us">English (US)</string>
+
+    <!-- Setup -->
+    <string name="setup_title">WhisprPhone Setup</string>
+    <string name="setup_enable_ime">Enable WhisprPhone in keyboard settings</string>
+    <string name="setup_grant_mic">Grant microphone permission</string>
+    <string name="setup_download">Download speech model</string>
+
+    <!-- Preference categories -->
+    <string name="pref_category_profile">Performance Profile</string>
+    <string name="pref_category_models">Model Management</string>
+    <string name="pref_category_advanced">Advanced</string>
+
+    <!-- Preference titles -->
+    <string name="pref_auto_mode">Auto Mode</string>
+    <string name="pref_auto_mode_summary">Automatically select best profile for your device</string>
+    <string name="pref_performance_preset">Performance Preset</string>
+    <string name="pref_device_info">Device Info</string>
+    <string name="pref_active_model">Active Model</string>
+    <string name="pref_active_model_summary">Select which downloaded model to use</string>
+    <string name="pref_storage_info">Storage Used</string>
+    <string name="pref_max_threads">Max Inference Threads</string>
+    <string name="pref_interim_results">Show Interim Results</string>
+    <string name="pref_interim_results_summary">Display partial transcriptions while processing (less stable)</string>
+    <string name="pref_privacy_local">Local-Only Processing</string>
+    <string name="pref_privacy_local_summary">All processing stays on device — no cloud services</string>
+    <string name="pref_performance_mode">Performance Mode</string>
+    <string name="pref_performance_mode_summary">Use GPU acceleration and more threads for faster inference</string>
+    <string name="pref_performance_mode_unavailable">Not available on Lite profile</string>
+
+    <!-- Model statuses -->
+    <string name="model_not_downloaded">Not downloaded — tap to download</string>
+    <string name="model_downloaded">Downloaded ✓ — tap to delete</string>
+    <string name="model_downloading">Downloading… %1$d%%</string>
+    <string name="model_recommended">★ Recommended for your device</string>
+    <string name="model_download_failed">Download failed — tap to retry</string>
+    <string name="model_deleting">Deleting…</string>
+
+    <!-- Processing feedback -->
+    <string name="status_ready">Ready</string>
+    <string name="status_listening">Listening…</string>
+    <string name="status_processing">Processing speech…</string>
+    <string name="status_transcribed">Transcribed ✓</string>
+    <string name="status_no_speech">No speech detected</string>
+    <string name="status_no_model">Model not downloaded</string>
+    <string name="status_lite_mode">Lite mode active: accuracy reduced for responsiveness</string>
+
+    <!-- Profile names -->
+    <string name="profile_flagship">Flagship</string>
+    <string name="profile_high">High</string>
+    <string name="profile_balanced">Balanced</string>
+    <string name="profile_lite">Lite</string>
+
+    <!-- Arrays for ListPreference -->
+    <string-array name="profile_entries">
+        <item>Flagship</item>
+        <item>High</item>
+        <item>Balanced</item>
+        <item>Lite</item>
+    </string-array>
+    <string-array name="profile_values">
+        <item>flagship</item>
+        <item>high</item>
+        <item>balanced</item>
+        <item>lite</item>
+    </string-array>
+</resources>

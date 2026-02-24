@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Active/recording state -->
+    <item android:state_selected="true">
+        <shape android:shape="oval">
+            <solid android:color="@color/mic_active" />
+            <size android:width="72dp" android:height="72dp" />
+        </shape>
+    </item>
+    <!-- Pressed state -->
+    <item android:state_pressed="true">
+        <shape android:shape="oval">
+            <solid android:color="@color/accent_dark" />
+            <size android:width="72dp" android:height="72dp" />
+        </shape>
+    </item>
+    <!-- Default idle state -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@color/mic_idle" />
+            <size android:width="72dp" android:height="72dp" />
+        </shape>
+    </item>
+</selector>
